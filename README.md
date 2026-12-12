@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">Furkan</h1>
 
-<!--
-**nakrufcodes/nakrufcodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Developer from Türkiye</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,cs,nim,html,css&theme=light" height="48" alt="Python, JavaScript, C#, Nim, HTML, CSS"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<h3>Projects</h3>
+
+<p>Coming soon.</p>
