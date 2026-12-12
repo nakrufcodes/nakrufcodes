@@ -8,6 +8,6 @@
 
 <br/>
 
-<h3>Projects</h3>
+## Projects
 
-<p>Coming soon.</p>
+- ☁️ [Puffly](https://github.com/nakrufcodes/Puffly): a minimalist desktop to-do app (C#, WPF)
