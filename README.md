@@ -10,4 +10,6 @@
 
 ## Projects
 
-- ☁️ [Puffly](https://github.com/nakrufcodes/Puffly): a minimalist desktop to-do app (C#, WPF)
+-  [Puffly](https://github.com/nakrufcodes/Puffly): a minimalist desktop to-do app (C#, WPF)
+
+-  [Siber Vatan](https://github.com/nakrufcodes/siber-vatan): an interactive cybersecurity educational game (HTML, CSS, JavaScript)
